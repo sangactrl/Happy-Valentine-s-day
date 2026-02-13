@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Duati ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg:#0f0b0d;
+  --primary:#e63946;
+  --soft:#f1c6cc;
+  --text:#f5f5f5;
+}
+
+*{box-sizing:border-box;margin:0;padding:0;}
+
+body{
+  background:linear-gradient(180deg,#0f0b0d,#1a0f14);
+  color:var(--text);
+  font-family:'Playfair Display',serif;
+  overflow:hidden;
+  touch-action:none;
+}
+
+/* PAGE TRANSITIONS */
+.page{
+  opacity:0;
+  pointer-events:none;
+  position:absolute;
+  width:100%;
+  height:100vh;
+  padding:60px 20px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  transition:opacity .6s ease;
+}
+
+.page.active{
+  opacity:1;
+  pointer-events:auto;
+}
+
+h1,h2{margin-bottom:18px;}
+
+.script{
+  font-family:'Pacifico',cursive;
+  color:var(--soft);
+}
+
+p{max-width:720px;line-height:1.8;}
+
+.nav{margin-top:40px;display:flex;gap:20px;}
+
+button{
+  padding:12px 30px;
+  border:none;
+  border-radius:30px;
+  background:var(--primary);
+  color:white;
+  font-size:1rem;
+  cursor:pointer;
+}
+
+button.secondary{
+  background:transparent;
+  border:1px solid var(--soft);
+}
+
+.photo{
+  width:260px;
+  max-width:90%;
+  border-radius:20px;
+  margin-bottom:20px;
+  box-shadow:0 0 40px rgba(230,57,70,.25),0 20px 40px rgba(0,0,0,.4);
+}
+
+footer{
+  margin-top:20px;
+  font-size:.9rem;
+  opacity:.85;
+}
+
+.music{
+  position:fixed;
+  top:15px;
+  right:15px;
+  opacity:.8;
+}
+
+.heart{
+  position:fixed;
+  bottom:-20px;
+  color:rgba(230,57,70,.6);
+  animation:floatUp linear forwards;
+}
+
+@keyframes floatUp{
+  to{transform:translateY(-120vh);opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<audio id="bgMusic" autoplay loop>
+<source src="waiting-aint-easy.mp3" type="audio/mpeg">
+</audio>
+
+<div class="music">
+<button onclick="toggleMusic()" id="musicBtn">🎵 Music</button>
+</div>
+
+<!-- PAGE 1 -->
+<div class="page active">
+<h1>Duati ❤️</h1>
+<p class="script">
+I’m sorry I couldn’t send anything this Valentine’s Day, so I made this website for you.  
+I know it’s simple, but it’s real.  
+I wish I could do more for you right now.
+</p>
+<div class="nav"><button onclick="nextPage()">Next →</button></div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page">
+<h2>🌷</h2>
+<p>
+Thank you for staying and for being patient.  
+I know I’m not easy to love, but I’m learning how to love you better.  
+Distance doesn’t change what you mean to me.
+</p>
+<div class="nav">
+<button class="secondary" onclick="prevPage()">← Back</button>
+<button onclick="nextPage()">Next →</button>
+</div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page">
+<h2>🪻</h2>
+<p>
+Distance tests us more than we expected.  
+We don’t always get it right, and we don’t always agree.  
+But we don’t walk away. We keep choosing each other.
+</p>
+<div class="nav">
+<button class="secondary" onclick="prevPage()">← Back</button>
+<button onclick="nextPage()">Next →</button>
+</div>
+</div>
+
+<!-- MEMORY INTRO -->
+<div class="page">
+<h2>❤️</h2>
+<p>These are small pieces of us — moments that remind me why we keep going.</p>
+<div class="nav">
+<button class="secondary" onclick="prevPage()">← Back</button>
+<button onclick="nextPage()">Next →</button>
+</div>
+</div>
+
+<!-- MEMORY 1 -->
+<div class="page">
+<h2>💞</h2>
+<img class="photo" src="photo4.jpg">
+<p>Mizo tawngin aw... Sap tawng thiam a zo hrih ka hmang zo.
+Ka rawn kal hmasak ber tum, kan inngaizawng tih pawh ka la awih mumal loh lai 😂😂</p>
+<div class="nav">
+<button class="secondary" onclick="prevPage()">← Back</button>
+<button onclick="nextPage()">Next →</button>
+</div>
+</div>
+
+<!-- MEMORY 2 -->
+<div class="page">
+<h2>❣️</h2>
+<img class="photo" src="photo5.jpg">
+<p>Nuam ve thlawt a ni. Min duh ve anga hetiang hian min lo hmangaih ang tih ka hriat hma vel...</p>
+<div class="nav">
+<button class="secondary" onclick="prevPage()">← Back</button>
+<button onclick="nextPage()">Next →</button>
+</div>
+</div>
+
+<!-- MEMORY 3 -->
+<div class="page">
+<h2>💕</h2>
+<img class="photo" src="photo6.jpg">
+<p>Min bual â chhoh lai vel, ka haw leh tur ringot ka ngaihtuaha mittui a tlak fap fap lai vel....</p>
+<div class="nav">
+<button class="secondary" onclick="prevPage()">← Back</button>
+<button onclick="nextPage()">Next →</button>
+</div>
+</div>
+
+<!-- TULIPS -->
+<div class="page">
+<h2>Tulips</h2>
+<img class="photo" src="tulips.jpg">
+<p>
+Here’s your favorite flower. I can’t give you the real one yet — the hugs, the moments, the real thing.  
+But I still choose you, always.  
+I love you.
+</p>
+<div class="nav">
+<button class="secondary" onclick="prevPage()">← Back</button>
+<button onclick="nextPage()">Next →</button>
+</div>
+</div>
+
+<!-- SECRET LOCK -->
+<div class="page">
+<h2>One Last Page</h2>
+<p>This opens only with a name from our future.</p>
+<input id="secretInput" placeholder="Our future daughter’s name">
+<div class="nav">
+<button onclick="unlockSecret()">Unlock ❤️</button>
+<button class="secondary" onclick="prevPage()">← Back</button>
+</div>
+</div>
+
+<!-- SECRET PAGE -->
+<div class="page" id="secretPage">
+<h2 class="script">🫶🏻</h2>
+<p>
+We’ve argued a lot, and I know I’ve hurt you more times than I should have.  
+I’m still learning, still trying to be better, even when I get insecure or react the wrong way.  
+I love you, and more than anything I want you to be happy and at peace, not stressed because of me.  
+I don’t expect perfection, just patience while I grow.  
+I hope we don’t give up on what we’re building, and that one day we look back from a place that’s ours, calm, happy, together.
+</p>
+<footer>
+Happy Valentine’s Day, Duati ❤️  
+This year it’s a website — next Valentine’s comes with a real gift.
+</footer>
+</div>
+
+<script>
+let current=0;
+const pages=document.querySelectorAll('.page');
+const SECRET_NAME='Faith';
+
+function showPage(i){
+pages[current].classList.remove('active');
+current=i;
+pages[current].classList.add('active');
+}
+
+function nextPage(){ if(current<pages.length-1) showPage(current+1); }
+function prevPage(){ if(current>0) showPage(current-1); }
+
+function unlockSecret(){
+const val=document.getElementById('secretInput').value.trim().toLowerCase();
+if(val===SECRET_NAME.toLowerCase()){
+pages[current].classList.remove('active');
+document.getElementById('secretPage').classList.add('active');
+}else alert('That name belongs to our future ❤️');
+}
+
+function toggleMusic(){
+const music=document.getElementById('bgMusic');
+const btn=document.getElementById('musicBtn');
+if(music.paused){music.play();btn.textContent='🔇 Pause';}
+else{music.pause();btn.textContent='🎵 Music';}
+}
+
+/* MOBILE SWIPE NAVIGATION */
+let startX=0;
+document.addEventListener('touchstart',e=>startX=e.touches[0].clientX);
+document.addEventListener('touchend',e=>{
+let diff=startX-e.changedTouches[0].clientX;
+if(Math.abs(diff)>50){
+if(diff>0) nextPage();
+else prevPage();
+}
+});
+
+/* FLOATING HEARTS */
+setInterval(()=>{
+const heart=document.createElement('div');
+heart.className='heart';
+heart.textContent='♥';
+heart.style.left=Math.random()*100+'vw';
+heart.style.animationDuration=6+Math.random()*4+'s';
+document.body.appendChild(heart);
+setTimeout(()=>heart.remove(),10000);
+},900);
+</script>
+
+</body>
+</html>
